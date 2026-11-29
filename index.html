@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Label Lineup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header>
+    <img class="logo" src="logo.png" alt="Campus Action Now by Switch4Good">
+    <div class="hud" id="hud">
+      <div class="steps" id="steps"></div>
+      <div class="lives" id="lives"></div>
+    </div>
+  </header>
+
+  <section class="screen center show" id="start-screen">
+    <p class="small-title">Warm-up game</p>
+    <h1>Label <span>Lineup</span></h1>
+    <p class="intro">Every carton tells a story. Read the Nutrition Facts and work out which milk is which.</p>
+
+    <ol class="rules">
+      <li>Each round shows two nutrition labels and two milks.</li>
+      <li>Tap a milk, then tap the label it belongs to. Or drag it there.</li>
+      <li>You have three lives. A wrong lineup costs one.</li>
+    </ol>
+
+    <button class="btn" id="start-btn">Start</button>
+  </section>
+
+  <section class="screen" id="round-screen">
+    <div class="round-top">
+      <p class="small-title" id="round-number"></p>
+      <h2 id="round-title"></h2>
+      <p class="prompt" id="prompt">Match each milk to its label.</p>
+      <p class="message" id="message"></p>
+    </div>
+
+    <div class="board" id="board"></div>
+    <div class="tray" id="tray"></div>
+
+    <div class="buttons">
+      <button class="btn" id="check-btn" disabled>Lock it in</button>
+    </div>
+
+    <div class="answer" id="answer">
+      <h3 id="answer-title"></h3>
+      <ul id="answer-list"></ul>
+      <button class="btn" id="next-btn">Next round</button>
+    </div>
+  </section>
+
+  <section class="screen center" id="end-screen">
+    <p class="small-title" id="end-small"></p>
+    <h1 id="end-title"></h1>
+    <div class="stars" id="stars"></div>
+    <p class="intro" id="end-text"></p>
+
+    <div class="takeaways" id="takeaways">
+      <b>What the labels showed</b>
+      <ul>
+        <li>Cholesterol only shows up on dairy labels. Plant milks have none.</li>
+        <li>The 12 g of sugar in dairy milk is lactose. Unsweetened plant milks can have 0 to 1 g.</li>
+        <li>Fiber is a plant thing: soy and oat milk have some, dairy has zero.</li>
+        <li>Plant milks differ a lot from each other, so the label is the place to check protein, sugar and fortification.</li>
+      </ul>
+    </div>
+
+    <button class="btn" id="again-btn">Play again</button>
+  </section>
+
+</div>
+
+<script src="milkgame.js"></script>
+</body>
+</html>
