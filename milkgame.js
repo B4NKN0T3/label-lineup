@@ -345,7 +345,7 @@ function gameover(won) {
     if (lives === 3) {
       document.getElementById('end-text').textContent = 'A perfect lineup. Three lives left and not one label got past you.';
     } else {
-      document.getElementById('end-text').textContent = 'You fin with ' + lives + lw + ' left.';
+      document.getElementById('end-text').textContent = 'You finished with ' + lives + lw + ' left.';
     }
     for (let i = 1; i <= 3; i++) {
       stars += '<svg viewBox="0 0 24 24" class="' + (i <= lives ? 'on' : '') + '">' + STAR + '</svg>';
